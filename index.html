@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb &amp; Crust Artisan Bakery | Home</title>
+  <!-- One external stylesheet shared by all 4 pages -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER + NAVIGATION (same on every page; class "active" = current page) -->
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Crumb &amp; Crust</a>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="products.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO BANNER: welcome message + two call-to-action buttons -->
+    <section id="hero-banner">
+      <h1>Freshly Baked, Every Single Morning</h1>
+      <p>Sourdough, French pastries, cupcakes and custom celebration cakes, made by hand in our neighborhood oven.</p>
+      <a class="btn btn-primary" href="products.html">View Our Menu</a>
+      <a class="btn btn-outline" href="contact.html">Order a Custom Cake</a>
+    </section>
+
+    <!-- TODAY'S FRESH BAKES: 4 cards laid out with CSS Grid (class "grid") -->
+    <section>
+      <h2 class="section-title">Today's Fresh Bakes</h2>
+      <div class="grid">
+        <article class="product-card">
+          <img src="images/sourdough.jpg" alt="Freshly baked country sourdough loaf" style="width: 100%; height: 208px; object-fit: cover; display: block;">
+          <div class="card-body">
+            <h3>Country Sourdough</h3>
+            <p>Slow-fermented for 24 hours with a crackly crust.</p>
+            <span class="badge">Fresh Daily</span>
+            <p class="price">Rs. 650</p>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/croissant.jpg" alt="Flaky butter croissants on a baking tray" style="width: 100%; height: 208px; object-fit: cover; display: block;">
+          <div class="card-body">
+            <h3>Butter Croissant</h3>
+            <p>Laminated by hand into light, buttery layers.</p>
+            <span class="badge">Fresh Daily</span>
+            <p class="price">Rs. 280</p>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/cupcakes.jpg" alt="Vanilla cupcake with cream frosting and sprinkles" style="width: 100%; height: 208px; object-fit: cover; display: block;">
+          <div class="card-body">
+            <h3>Vanilla Cupcakes (Box of 6)</h3>
+            <p>Soft vanilla sponge with swirled buttercream.</p>
+            <span class="badge">Eggless</span>
+            <p class="price">Rs. 1,400</p>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/cake.jpg" alt="Chocolate truffle celebration cake" style="width: 100%; height: 208px; object-fit: cover; display: block;">
+          <div class="card-body">
+            <h3>Chocolate Truffle Cake</h3>
+            <p>Rich cocoa layers with a silky ganache finish.</p>
+            <span class="badge">Made to Order</span>
+            <p class="price">Rs. 3,200 / lb</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BAKING PHILOSOPHY STRIP: Flexbox row (class "feature-row") -->
+    <section class="highlight-strip">
+      <h2>Why Choose Us</h2>
+      <div class="feature-row">
+        <div class="feature">
+          <h3>Honest Ingredients</h3>
+          <p>Real butter, unbleached flour and no artificial preservatives.</p>
+        </div>
+        <div class="feature">
+          <h3>Baked Before Dawn</h3>
+          <p>Every loaf and pastry comes out of the oven the same morning you buy it.</p>
+        </div>
+        <div class="feature">
+          <h3>Made For Your Moments</h3>
+          <p>Birthdays, weddings or a quiet Sunday: we design cakes around your story.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (styled by ID #main-footer) -->
+  <footer id="main-footer">
+    <p>&copy; 2026 Crumb &amp; Crust Artisan Bakery | Faisalabad, Pakistan</p>
+    <p><a href="index.html">Home</a> | <a href="products.html">Menu</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>

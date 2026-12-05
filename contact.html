@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb &amp; Crust Artisan Bakery | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">Crumb &amp; Crust</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Contact &amp; Custom Orders</h1>
+      <p>Tell us about your celebration and we will bake it.</p>
+    </section>
+
+    <!-- Flexbox layout: contact details on the left, form on the right -->
+    <section class="contact-layout">
+      <article class="contact-info">
+        <h2>Visit Us</h2>
+        <!-- Placeholder details: replace with your own -->
+        <p><strong>Address:</strong> Shop 12, LonayWala, Faisalabad, Punjab</p>
+        <p><strong>Phone:</strong> +92 300 0000000</p>
+        <p><strong>Email:</strong> hello@crumbandcrust.example</p>
+        <p><strong>Hours:</strong> Mon - Thu 8 AM - 9 PM, Fri 8 AM - 12 PM and 2:30 PM - 10 PM, Sat - Sun 9 AM - 10 PM</p>
+        <!-- Google Map of Faisalabad -->
+        <iframe src="https://www.google.com/maps?q=Faisalabad,+Punjab,+Pakistan&amp;output=embed" title="Map of Faisalabad" loading="lazy" style="width: 100%; height: 250px; border: 0; border-radius: 12px; display: block;"></iframe>
+      </article>
+
+      <!-- CUSTOM CAKE & INQUIRY FORM (pure HTML5, styled by ID #contact-form) -->
+      <form id="contact-form" action="#" method="post">
+        <h2>Custom Cake &amp; Inquiry Form</h2>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX" required>
+
+        <label for="order-type">Order Type</label>
+        <select id="order-type" name="order-type">
+          <option>Custom Celebration Cake</option>
+          <option>Cupcakes / Party Order</option>
+          <option>Bread &amp; Pastry Order</option>
+          <option>General Inquiry</option>
+        </select>
+
+        <label for="date">Delivery Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Flavor, size, design ideas..."></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="main-footer">
+    <p>&copy; 2026 Crumb &amp; Crust Artisan Bakery | LonayWala Faisalabad, Pakistan</p>
+    <p><a href="index.html">Home</a> | <a href="products.html">Menu</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>
